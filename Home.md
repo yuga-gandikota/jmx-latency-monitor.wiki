@@ -1,7 +1,7 @@
 Welcome to the jmx-latency-monitor wiki!
 
 - introduction, need.
-- installtion
+- installation
   - maven
 - setup
   - MBeanExporter setup.
